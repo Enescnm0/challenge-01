@@ -1,0 +1,1 @@
+# Ek sistem paketi gerekmez; tum bagimliliklar referans ortamda mevcuttur.

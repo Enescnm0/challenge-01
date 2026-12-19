@@ -1,0 +1,2 @@
+# Referans ortam (T3 Gemstone OS Minimal v2026.1 + t3-gem-o1-edgeai 11.0)
+# onnxruntime-tidl, opencv ve numpy paketlerini halihazirda icerdigi icin ek pip bagimliligi gerekmez.
