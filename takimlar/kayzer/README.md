@@ -75,7 +75,9 @@ sudo python3 olcum/calistir.py --takim kayzer
 
 ## Demo videosu
 
-YouTube demo videosu (30–90 saniye, kesintisiz ve kurgusuz T3 Gemstone O1 canlı çalışma çekimi) çekilip yüklendikten sonra bağlantı buraya ve başvuru formuna eklenecektir: https://youtu.be/DEMO_VIDEO_LINKI
+T3 Gemstone O1 üzerinde canlı 4-TOPS NPU drone tespiti, MPC takip ve gerçek zamanlı sistem çalışması (kesintisiz, kurgusuz çekim):
+
+https://youtu.be/duI3ankgSZY?is=D76Zet_9UR9WzJeB
 
 ## Bu yarışmadaki katkı
 
